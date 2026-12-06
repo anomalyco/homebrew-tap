@@ -1,8 +1,8 @@
 cask "spaceman" do
-  version "0.3.9"
-  sha256 "06e011fb5535cd813cb1cdbed49ef25e6d2a7d9c3a5d90a5cd49116ddbc5623a"
+  version "0.3.10"
+  sha256 "2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a"
 
-  url "https://anoma.ly/release/spaceman/files/06e011fb5535cd813cb1cdbed49ef25e6d2a7d9c3a5d90a5cd49116ddbc5623a/Spaceman.zip"
+  url "https://anoma.ly/release/spaceman/files/2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a/Spaceman.zip"
   name "Spaceman"
   desc "Tiling window manager with stable logical windows"
   homepage "https://anoma.ly/spaceman/"
