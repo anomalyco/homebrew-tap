@@ -1,8 +1,8 @@
 cask "hex" do
-  version "3.6.1"
-  sha256 "569fc3d07e963dbd3035a42237725d466b12e03a6769ba0955c325924db41998"
+  version "3.7.0"
+  sha256 "09b50bbae186d9b2978f51c4ae0892fb2433e5deaaf765df40b06852b0c5b40b"
 
-  url "https://anoma.ly/release/hex/files/569fc3d07e963dbd3035a42237725d466b12e03a6769ba0955c325924db41998/Hex.dmg"
+  url "https://anoma.ly/release/hex/files/09b50bbae186d9b2978f51c4ae0892fb2433e5deaaf765df40b06852b0c5b40b/Hex.dmg"
   name "Hex"
   desc "Local voice dictation"
   homepage "https://anoma.ly/hex/"
