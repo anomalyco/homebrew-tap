@@ -4,13 +4,13 @@
 class Bjq < Formula
   desc "Streaming jq-compatible JSON processor written in safe Blood"
   homepage "https://blood-lang.org/bjq"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://blood-lang.org/releases/bjq/v0.1.0/bjq-0.1.0-macos-arm64.tar.gz"
-      sha256 "44727f76a42e2d29cc163bef2d88ca4c11735c70ad4107d72c50b677c3a371f7"
+      url "https://blood-lang.org/releases/bjq/v0.1.1/bjq-0.1.1-macos-arm64.tar.gz"
+      sha256 "925d9e7f916bc19da97105fc5376711c7f9c6b9102b64bdc4a0285b6b08f550f"
 
       def install
         bin.install "bjq"
@@ -20,19 +20,19 @@ class Bjq < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://blood-lang.org/releases/bjq/v0.1.0/bjq-0.1.0-linux-arm64.tar.gz"
-      sha256 "594e49b2c16c79d50aa16d0d7e83e5700553063f47a068c55c77476844f2bb49"
+      url "https://blood-lang.org/releases/bjq/v0.1.1/bjq-0.1.1-linux-arm64.tar.gz"
+      sha256 "0cdde2d0d8165cd9e4465078700ba9a6cd37ab0f255ae63d45ad14d11d9be26d"
 
       def install
         bin.install "bjq"
       end
     elsif Hardware::CPU.intel?
       if Hardware::CPU.avx2?
-        url "https://blood-lang.org/releases/bjq/v0.1.0/bjq-0.1.0-linux-x86_64.tar.gz"
-        sha256 "513cd5f34653e7d6742f29df94684cfebbc7720eca196c2b1d0a000e561d875a"
+        url "https://blood-lang.org/releases/bjq/v0.1.1/bjq-0.1.1-linux-x86_64.tar.gz"
+        sha256 "2b5ce4d23f9c1cf9895bc8fce48fe6d71578040a6929801d09ca5d13f114cab9"
       else
-        url "https://blood-lang.org/releases/bjq/v0.1.0/bjq-0.1.0-linux-x86_64-baseline.tar.gz"
-        sha256 "30500af5c1469b788882b13a348716e806c085d8338a92fb71d5b010bf0f3908"
+        url "https://blood-lang.org/releases/bjq/v0.1.1/bjq-0.1.1-linux-x86_64-baseline.tar.gz"
+        sha256 "d1e54ee9a7af3a09183441ece842d0d402009f4b74042980a74ee575477f2852"
       end
 
       def install
