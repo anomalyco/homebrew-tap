@@ -1,6 +1,3 @@
-# typed: false
-# frozen_string_literal: true
-
 class Bgrep < Formula
   desc "Drop-in ripgrep replacement written in safe Blood"
   homepage "https://blood-lang.org/bgrep"
@@ -8,37 +5,30 @@ class Bgrep < Formula
   license "MIT"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://blood-lang.org/releases/bgrep/v0.1.7/bgrep-0.1.7-macos-arm64.tar.gz"
-      sha256 "703ec8375514d3df9766e55b6d1fb4808be2fe4a436f2adfa0be6fab77621880"
-
-      def install
-        bin.install "bgrep"
-      end
+    on_arm do
+      url "https://anoma.ly/release/bgrep/files/9d1526f038c5941fa3d0f3f05f1dca5ae7b2b843f711e3a8810e407d51f8b13c/bgrep-0.1.7-macos-arm64.tar.gz"
+      sha256 "9d1526f038c5941fa3d0f3f05f1dca5ae7b2b843f711e3a8810e407d51f8b13c"
     end
   end
 
   on_linux do
-    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://blood-lang.org/releases/bgrep/v0.1.7/bgrep-0.1.7-linux-arm64.tar.gz"
-      sha256 "43a42d64d1d865c31e8c68d7f28cbd7e5e68468a47aa822eaf2ba8f5c8079907"
-
-      def install
-        bin.install "bgrep"
-      end
-    elsif Hardware::CPU.intel?
+    on_arm do
+      url "https://anoma.ly/release/bgrep/files/f2407729f0ca6e494ab48eb5af4e07b35a09fe8fc46e4ffc7de1d285b2927562/bgrep-0.1.7-linux-arm64.tar.gz"
+      sha256 "f2407729f0ca6e494ab48eb5af4e07b35a09fe8fc46e4ffc7de1d285b2927562"
+    end
+    on_intel do
       if Hardware::CPU.avx2?
-        url "https://blood-lang.org/releases/bgrep/v0.1.7/bgrep-0.1.7-linux-x86_64.tar.gz"
-        sha256 "586cddd2dbc54117ced66a79bc00991a5af8ebf37966ae2d01c52ecd222769fe"
+        url "https://anoma.ly/release/bgrep/files/f95c1627615cd89a9d34aee115b8cf7d8f064487a1ad16ab9fc9c154928d2de0/bgrep-0.1.7-linux-x64.tar.gz"
+        sha256 "f95c1627615cd89a9d34aee115b8cf7d8f064487a1ad16ab9fc9c154928d2de0"
       else
-        url "https://blood-lang.org/releases/bgrep/v0.1.7/bgrep-0.1.7-linux-x86_64-baseline.tar.gz"
-        sha256 "a90b04b757c5e06066c7af1ce5783b796010681f3ec817fd2c4b42e4e2b57d59"
-      end
-
-      def install
-        bin.install "bgrep"
+        url "https://anoma.ly/release/bgrep/files/1e47e72179196abf7af3e059bb47104dd3b5ba4ecb2186163418502eb667327a/bgrep-0.1.7-linux-x64-baseline.tar.gz"
+        sha256 "1e47e72179196abf7af3e059bb47104dd3b5ba4ecb2186163418502eb667327a"
       end
     end
+  end
+
+  def install
+    bin.install "bgrep"
   end
 
   test do
