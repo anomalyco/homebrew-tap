@@ -1,28 +1,28 @@
 class Bjq < Formula
   desc "Streaming jq-compatible JSON processor written in safe Blood"
   homepage "https://blood-lang.org/bjq"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bjq/files/dc53d9850f5080f86223752cd73cfe3f849d9864a7b925d19a155ba61bd37061/bjq-0.1.1-macos-arm64.tar.gz"
-      sha256 "dc53d9850f5080f86223752cd73cfe3f849d9864a7b925d19a155ba61bd37061"
+      url "https://anoma.ly/release/bjq/files/ea9528183c53e4bb60ba76dd9eb252dc458e75fdb2a05eee6ed27a3794bd94e1/bjq-0.1.2-macos-arm64.tar.gz"
+      sha256 "ea9528183c53e4bb60ba76dd9eb252dc458e75fdb2a05eee6ed27a3794bd94e1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bjq/files/dafdd0d39d5e096682cea2df058cc15fe16807b1e1dd5e530861427d77a1f573/bjq-0.1.1-linux-arm64.tar.gz"
-      sha256 "dafdd0d39d5e096682cea2df058cc15fe16807b1e1dd5e530861427d77a1f573"
+      url "https://anoma.ly/release/bjq/files/27865a29cc932edbf5f8b4791d7190de9bc5b0781dbd7b99c6d795a58f451ca5/bjq-0.1.2-linux-arm64.tar.gz"
+      sha256 "27865a29cc932edbf5f8b4791d7190de9bc5b0781dbd7b99c6d795a58f451ca5"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bjq/files/75450b523559cc7fe5037e5d217056fd839011825a8ca37b7f07d8a00f7a8171/bjq-0.1.1-linux-x64.tar.gz"
-        sha256 "75450b523559cc7fe5037e5d217056fd839011825a8ca37b7f07d8a00f7a8171"
+        url "https://anoma.ly/release/bjq/files/8757312032b4f1be78102a0773683cab7369937d70bacd451622c1c1d7fa939e/bjq-0.1.2-linux-x64.tar.gz"
+        sha256 "8757312032b4f1be78102a0773683cab7369937d70bacd451622c1c1d7fa939e"
       else
-        url "https://anoma.ly/release/bjq/files/297a13bbde745e8641748737c7400282a1cd6998e93f7a2ffc32925571bae520/bjq-0.1.1-linux-x64-baseline.tar.gz"
-        sha256 "297a13bbde745e8641748737c7400282a1cd6998e93f7a2ffc32925571bae520"
+        url "https://anoma.ly/release/bjq/files/20d6d71c8ceeabf250dbb4a508ef7efd6f6315ac42099fea71f4c82c1f0e35e8/bjq-0.1.2-linux-x64-baseline.tar.gz"
+        sha256 "20d6d71c8ceeabf250dbb4a508ef7efd6f6315ac42099fea71f4c82c1f0e35e8"
       end
     end
   end
