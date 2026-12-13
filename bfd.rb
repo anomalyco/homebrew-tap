@@ -1,44 +1,34 @@
-# typed: false
-# frozen_string_literal: true
-
 class Bfd < Formula
   desc "Drop-in parallel fd file finder written in safe Blood"
   homepage "https://blood-lang.org/bfd"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://blood-lang.org/releases/bfd/v0.1.2/bfd-0.1.2-macos-arm64.tar.gz"
-      sha256 "98f58a5f0cd5b16379774e23f280b5c733b6664d188457c47eda6b57d6185a07"
-
-      def install
-        bin.install "bfd"
-      end
+    on_arm do
+      url "https://anoma.ly/release/bfd/files/10754df0007f3f1609191ef31db2c56108fd3c58fba75f3da16f2a43a77802ea/bfd-0.1.3-macos-arm64.tar.gz"
+      sha256 "10754df0007f3f1609191ef31db2c56108fd3c58fba75f3da16f2a43a77802ea"
     end
   end
 
   on_linux do
-    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://blood-lang.org/releases/bfd/v0.1.2/bfd-0.1.2-linux-arm64.tar.gz"
-      sha256 "c5345c3eaa4f64775d0448458c535bd2e4873c5e5d24878a80ca5e05e8e024da"
-
-      def install
-        bin.install "bfd"
-      end
-    elsif Hardware::CPU.intel?
+    on_arm do
+      url "https://anoma.ly/release/bfd/files/f8a55b24b739a086f0258277b21fa8ef70fd5b645bc2f13a261f1fa3b3da935c/bfd-0.1.3-linux-arm64.tar.gz"
+      sha256 "f8a55b24b739a086f0258277b21fa8ef70fd5b645bc2f13a261f1fa3b3da935c"
+    end
+    on_intel do
       if Hardware::CPU.avx2?
-        url "https://blood-lang.org/releases/bfd/v0.1.2/bfd-0.1.2-linux-x86_64.tar.gz"
-        sha256 "6b6a4e77f233bd51406f7d8c147645d8e9d6e4f3ce42e5243d5dc71748a8e1eb"
+        url "https://anoma.ly/release/bfd/files/fe58e2f8e1ce8c124041fcec072104b2929b0fcb170c3b3c24e554c7c0d4b8da/bfd-0.1.3-linux-x64.tar.gz"
+        sha256 "fe58e2f8e1ce8c124041fcec072104b2929b0fcb170c3b3c24e554c7c0d4b8da"
       else
-        url "https://blood-lang.org/releases/bfd/v0.1.2/bfd-0.1.2-linux-x86_64-baseline.tar.gz"
-        sha256 "4db5411ac587ff0eb314d0e1d683ceca46796c8e52d0ea0df933fe425297690a"
-      end
-
-      def install
-        bin.install "bfd"
+        url "https://anoma.ly/release/bfd/files/4c1db8ffd17543889d70595ca51a3fa8edb5038327845c28458b9c5c3a826871/bfd-0.1.3-linux-x64-baseline.tar.gz"
+        sha256 "4c1db8ffd17543889d70595ca51a3fa8edb5038327845c28458b9c5c3a826871"
       end
     end
+  end
+
+  def install
+    bin.install "bfd"
   end
 
   test do
