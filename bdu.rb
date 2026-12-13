@@ -1,6 +1,3 @@
-# typed: false
-# frozen_string_literal: true
-
 class Bdu < Formula
   desc "Fast disk usage analyzer with streaming TUI written in safe Blood"
   homepage "https://blood-lang.org/bdu"
@@ -8,37 +5,30 @@ class Bdu < Formula
   license "MIT"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://blood-lang.org/releases/bdu/v0.1.1/bdu-0.1.1-macos-arm64.tar.gz"
-      sha256 "a38e2f7dbdbd5981c7fcfeecd1b9e95b36fbba3410e3356ab765a8fdd3b3203e"
-
-      def install
-        bin.install "bdu"
-      end
+    on_arm do
+      url "https://anoma.ly/release/bdu/files/a3f1f9d4e83a440d3d8c7702389dd4c23aa4dc9612bca370152cef70b95b808c/bdu-0.1.1-macos-arm64.tar.gz"
+      sha256 "a3f1f9d4e83a440d3d8c7702389dd4c23aa4dc9612bca370152cef70b95b808c"
     end
   end
 
   on_linux do
-    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://blood-lang.org/releases/bdu/v0.1.1/bdu-0.1.1-linux-arm64.tar.gz"
-      sha256 "078f9fe417faf4319e95432f9f8f04b51c0883d63dbf4e1b01708f351644f2ca"
-
-      def install
-        bin.install "bdu"
-      end
-    elsif Hardware::CPU.intel?
+    on_arm do
+      url "https://anoma.ly/release/bdu/files/49f96197631804b044d2c21aeb243f243c2e2559ff3d804d1b280da67b6d755f/bdu-0.1.1-linux-arm64.tar.gz"
+      sha256 "49f96197631804b044d2c21aeb243f243c2e2559ff3d804d1b280da67b6d755f"
+    end
+    on_intel do
       if Hardware::CPU.avx2?
-        url "https://blood-lang.org/releases/bdu/v0.1.1/bdu-0.1.1-linux-x86_64.tar.gz"
-        sha256 "13c41889e174d4af535f68ee242743371cfec0dd9f0cbc567d53140a65ca7f78"
+        url "https://anoma.ly/release/bdu/files/5afb2a6246469e4057a0acb3e7b986bcff7bc3aff4e171b6f776f14fe7a82c02/bdu-0.1.1-linux-x64.tar.gz"
+        sha256 "5afb2a6246469e4057a0acb3e7b986bcff7bc3aff4e171b6f776f14fe7a82c02"
       else
-        url "https://blood-lang.org/releases/bdu/v0.1.1/bdu-0.1.1-linux-x86_64-baseline.tar.gz"
-        sha256 "5879248182be54f8ea2aa17616d3e53dd4891d4c562f17df71a803e68275e59d"
-      end
-
-      def install
-        bin.install "bdu"
+        url "https://anoma.ly/release/bdu/files/9d4875763887e141a9c507ea4c7f121a33640fefab545ee5d0d5ca8e0ecf5255/bdu-0.1.1-linux-x64-baseline.tar.gz"
+        sha256 "9d4875763887e141a9c507ea4c7f121a33640fefab545ee5d0d5ca8e0ecf5255"
       end
     end
+  end
+
+  def install
+    bin.install "bdu"
   end
 
   test do
