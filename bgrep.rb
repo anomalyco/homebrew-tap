@@ -1,28 +1,28 @@
 class Bgrep < Formula
   desc "Drop-in ripgrep replacement written in safe Blood"
   homepage "https://blood-lang.org/bgrep"
-  version "0.1.7"
+  version "0.1.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bgrep/files/9d1526f038c5941fa3d0f3f05f1dca5ae7b2b843f711e3a8810e407d51f8b13c/bgrep-0.1.7-macos-arm64.tar.gz"
-      sha256 "9d1526f038c5941fa3d0f3f05f1dca5ae7b2b843f711e3a8810e407d51f8b13c"
+      url "https://anoma.ly/release/bgrep/files/21802c916e1a6f72baa7d2b2b4aa82329185d40fab5239126895369ee9f61b8b/bgrep-0.1.8-macos-arm64.tar.gz"
+      sha256 "21802c916e1a6f72baa7d2b2b4aa82329185d40fab5239126895369ee9f61b8b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bgrep/files/f2407729f0ca6e494ab48eb5af4e07b35a09fe8fc46e4ffc7de1d285b2927562/bgrep-0.1.7-linux-arm64.tar.gz"
-      sha256 "f2407729f0ca6e494ab48eb5af4e07b35a09fe8fc46e4ffc7de1d285b2927562"
+      url "https://anoma.ly/release/bgrep/files/e4a9773ad887de859abb35ad0ce38fafc0c584dc84e7581c0f87bf1a1509d541/bgrep-0.1.8-linux-arm64.tar.gz"
+      sha256 "e4a9773ad887de859abb35ad0ce38fafc0c584dc84e7581c0f87bf1a1509d541"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bgrep/files/f95c1627615cd89a9d34aee115b8cf7d8f064487a1ad16ab9fc9c154928d2de0/bgrep-0.1.7-linux-x64.tar.gz"
-        sha256 "f95c1627615cd89a9d34aee115b8cf7d8f064487a1ad16ab9fc9c154928d2de0"
+        url "https://anoma.ly/release/bgrep/files/4fe6252c41e20116f3f016dab9b759af94081f88331851fa51d683056a93aa36/bgrep-0.1.8-linux-x64.tar.gz"
+        sha256 "4fe6252c41e20116f3f016dab9b759af94081f88331851fa51d683056a93aa36"
       else
-        url "https://anoma.ly/release/bgrep/files/1e47e72179196abf7af3e059bb47104dd3b5ba4ecb2186163418502eb667327a/bgrep-0.1.7-linux-x64-baseline.tar.gz"
-        sha256 "1e47e72179196abf7af3e059bb47104dd3b5ba4ecb2186163418502eb667327a"
+        url "https://anoma.ly/release/bgrep/files/18e74a60bdf9741da05b5b43bcf073892340c6789654589c46ee88a8243d76db/bgrep-0.1.8-linux-x64-baseline.tar.gz"
+        sha256 "18e74a60bdf9741da05b5b43bcf073892340c6789654589c46ee88a8243d76db"
       end
     end
   end
