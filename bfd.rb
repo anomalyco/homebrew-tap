@@ -1,28 +1,28 @@
 class Bfd < Formula
   desc "Drop-in parallel fd file finder written in safe Blood"
   homepage "https://blood-lang.org/bfd"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bfd/files/10754df0007f3f1609191ef31db2c56108fd3c58fba75f3da16f2a43a77802ea/bfd-0.1.3-macos-arm64.tar.gz"
-      sha256 "10754df0007f3f1609191ef31db2c56108fd3c58fba75f3da16f2a43a77802ea"
+      url "https://anoma.ly/release/bfd/files/14a2180fcb3717808add26e0047381e4e405d11b473409e86dae1d7cd5e193ce/bfd-0.1.4-macos-arm64.tar.gz"
+      sha256 "14a2180fcb3717808add26e0047381e4e405d11b473409e86dae1d7cd5e193ce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bfd/files/f8a55b24b739a086f0258277b21fa8ef70fd5b645bc2f13a261f1fa3b3da935c/bfd-0.1.3-linux-arm64.tar.gz"
-      sha256 "f8a55b24b739a086f0258277b21fa8ef70fd5b645bc2f13a261f1fa3b3da935c"
+      url "https://anoma.ly/release/bfd/files/d1e79ee21b3b688f3da482494bac02703f32db28eccdb7659d7eb0bbb4fab410/bfd-0.1.4-linux-arm64.tar.gz"
+      sha256 "d1e79ee21b3b688f3da482494bac02703f32db28eccdb7659d7eb0bbb4fab410"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bfd/files/fe58e2f8e1ce8c124041fcec072104b2929b0fcb170c3b3c24e554c7c0d4b8da/bfd-0.1.3-linux-x64.tar.gz"
-        sha256 "fe58e2f8e1ce8c124041fcec072104b2929b0fcb170c3b3c24e554c7c0d4b8da"
+        url "https://anoma.ly/release/bfd/files/5e6a1cdb33c1654ecd6cceb8a80e1d485db33a93dc85f215a3b8507a887e7fda/bfd-0.1.4-linux-x64.tar.gz"
+        sha256 "5e6a1cdb33c1654ecd6cceb8a80e1d485db33a93dc85f215a3b8507a887e7fda"
       else
-        url "https://anoma.ly/release/bfd/files/4c1db8ffd17543889d70595ca51a3fa8edb5038327845c28458b9c5c3a826871/bfd-0.1.3-linux-x64-baseline.tar.gz"
-        sha256 "4c1db8ffd17543889d70595ca51a3fa8edb5038327845c28458b9c5c3a826871"
+        url "https://anoma.ly/release/bfd/files/f9b83b13cd319b34012509fdfa6c45577c85cfb5a29e2bee7b5b6f71c665f03f/bfd-0.1.4-linux-x64-baseline.tar.gz"
+        sha256 "f9b83b13cd319b34012509fdfa6c45577c85cfb5a29e2bee7b5b6f71c665f03f"
       end
     end
   end
