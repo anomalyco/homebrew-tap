@@ -1,28 +1,28 @@
 class Bdiff < Formula
   desc "Drop-in diff that writes and applies unified patches, in safe Blood"
   homepage "https://blood-lang.org/bdiff"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bdiff/files/f7b143ee60ed315595ff93b1f7edd4e7a210445f8f562720c7597c5d037dfa7f/bdiff-0.2.1-macos-arm64.tar.gz"
-      sha256 "f7b143ee60ed315595ff93b1f7edd4e7a210445f8f562720c7597c5d037dfa7f"
+      url "https://anoma.ly/release/bdiff/files/48f14ea539796a785ac922cbc920b05d3b032d850b9e751a1a7dc35e9d066611/bdiff-0.2.2-macos-arm64.tar.gz"
+      sha256 "48f14ea539796a785ac922cbc920b05d3b032d850b9e751a1a7dc35e9d066611"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bdiff/files/0f82d9c986bb320aaf5fa9804b960969626a0e26e63957a2b3e39dcb51abd0d2/bdiff-0.2.1-linux-arm64.tar.gz"
-      sha256 "0f82d9c986bb320aaf5fa9804b960969626a0e26e63957a2b3e39dcb51abd0d2"
+      url "https://anoma.ly/release/bdiff/files/2b9e5dc46653bd660e4d96f2da485e1c5947f9b0bddb1790e6939a2c491b327d/bdiff-0.2.2-linux-arm64.tar.gz"
+      sha256 "2b9e5dc46653bd660e4d96f2da485e1c5947f9b0bddb1790e6939a2c491b327d"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bdiff/files/fb37ff77964c0dd04303f98e2ad94bc390637408065dd28a580e2178a1ba2b7e/bdiff-0.2.1-linux-x64.tar.gz"
-        sha256 "fb37ff77964c0dd04303f98e2ad94bc390637408065dd28a580e2178a1ba2b7e"
+        url "https://anoma.ly/release/bdiff/files/11018f228c5aabdacaaaed2c62cf645dfec64a7e2af25dada5fc2024cfad95f3/bdiff-0.2.2-linux-x64.tar.gz"
+        sha256 "11018f228c5aabdacaaaed2c62cf645dfec64a7e2af25dada5fc2024cfad95f3"
       else
-        url "https://anoma.ly/release/bdiff/files/ac917546d88a8a05d84e72547a35b58ca2c4e5f31ccd71341152534d19b77e48/bdiff-0.2.1-linux-x64-baseline.tar.gz"
-        sha256 "ac917546d88a8a05d84e72547a35b58ca2c4e5f31ccd71341152534d19b77e48"
+        url "https://anoma.ly/release/bdiff/files/68c2ec8e8dd593e749b5639cdf010853b60a3c11fc1380a20a5df7c6bc879da4/bdiff-0.2.2-linux-x64-baseline.tar.gz"
+        sha256 "68c2ec8e8dd593e749b5639cdf010853b60a3c11fc1380a20a5df7c6bc879da4"
       end
     end
   end
