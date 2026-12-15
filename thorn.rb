@@ -1,22 +1,15 @@
 class Thorn < Formula
-  desc "Package manager and build system with JavaScript recipes for Arch Linux"
+  desc "Package manager and build system with JavaScript recipes for Linux x86-64"
   homepage "https://github.com/anomalyco/thorn"
-  url "https://github.com/anomalyco/thorn/releases/download/v0.1.2/thorn-0.1.2-linux-x64.tar.gz"
-  version "0.1.2"
-  sha256 "49ebae6935fc8691eae324c9c8ec1330b58697df919f4cd94f8e419a1cae6fea"
+  url "https://github.com/anomalyco/thorn/releases/download/v0.2.0/thorn-0.2.0-linux-x64.tar.gz"
+  version "0.2.0"
+  sha256 "84d6124fa7e4ff89ff83d0e59226f4c854055b9d3407ef75089c7a75df05a8ba"
 
   depends_on arch: :x86_64
   depends_on :linux
-  depends_on "jq"
-  depends_on "zstd"
 
   def install
-    libexec.install Dir["*"]
-    bin.install_symlink libexec/"thorn"
-  end
-
-  def caveats
-    "Building packages requires an Arch Linux host with pacman and user namespaces."
+    bin.install "thorn"
   end
 
   test do
