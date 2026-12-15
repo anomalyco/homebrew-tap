@@ -1,9 +1,9 @@
 class Thorn < Formula
   desc "Package manager and build system with JavaScript recipes for Arch Linux"
   homepage "https://github.com/anomalyco/thorn"
-  url "https://github.com/anomalyco/thorn/releases/download/v0.1.0/thorn-0.1.0-linux-x64.tar.gz"
-  version "0.1.0"
-  sha256 "6210d8ebd8c290b2fd7d70af04bde5e031d4c3c32eea5508e98040944c9eafc3"
+  url "https://github.com/anomalyco/thorn/releases/download/v0.1.1/thorn-0.1.1-linux-x64.tar.gz"
+  version "0.1.1"
+  sha256 "83e0b1f439296432f59e656122e3aece2369c85b0795605f0b90bba9f49e11c0"
 
   depends_on arch: :x86_64
   depends_on :linux
