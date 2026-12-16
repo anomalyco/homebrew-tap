@@ -5,7 +5,14 @@ class Bsort < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/bsort/files/343b6bb80e934d52dfada6a9e76ae2011f9227ddf95aa53beca23ae11adddc02/bsort-0.1.1-macos-arm64.tar.gz"
+      sha256 "343b6bb80e934d52dfada6a9e76ae2011f9227ddf95aa53beca23ae11adddc02"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/bsort/files/343b6bb80e934d52dfada6a9e76ae2011f9227ddf95aa53beca23ae11adddc02/bsort-0.1.1-macos-arm64.tar.gz"
       sha256 "343b6bb80e934d52dfada6a9e76ae2011f9227ddf95aa53beca23ae11adddc02"
     end
