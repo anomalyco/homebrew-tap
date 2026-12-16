@@ -1,28 +1,28 @@
 class Bdu < Formula
   desc "Fast disk usage analyzer with streaming TUI written in safe Blood"
   homepage "https://blood-lang.org/bdu"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bdu/files/afb874f328fcb589436678f88863ab88ef65749cee2f02a185db68eaa37409d5/bdu-0.1.2-macos-arm64.tar.gz"
-      sha256 "afb874f328fcb589436678f88863ab88ef65749cee2f02a185db68eaa37409d5"
+      url "https://anoma.ly/release/bdu/files/6682382cf00cdbe4f873b40e0b258a0c89f85728498218e5222bca872b7f0594/bdu-0.1.3-macos-arm64.tar.gz"
+      sha256 "6682382cf00cdbe4f873b40e0b258a0c89f85728498218e5222bca872b7f0594"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bdu/files/fa61ebb5d0a6a69c70f9fc0930821cbb99ec336b061316523f905c2bbcfc4cb1/bdu-0.1.2-linux-arm64.tar.gz"
-      sha256 "fa61ebb5d0a6a69c70f9fc0930821cbb99ec336b061316523f905c2bbcfc4cb1"
+      url "https://anoma.ly/release/bdu/files/d0be544d5ee52f9c232b022215774ec83c603094146a78037a3f793f17754642/bdu-0.1.3-linux-arm64.tar.gz"
+      sha256 "d0be544d5ee52f9c232b022215774ec83c603094146a78037a3f793f17754642"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bdu/files/c0e1c3e7c899ee83faed80aefb9b3cf700c2ad92bc731b5efed5e81921e72709/bdu-0.1.2-linux-x64.tar.gz"
-        sha256 "c0e1c3e7c899ee83faed80aefb9b3cf700c2ad92bc731b5efed5e81921e72709"
+        url "https://anoma.ly/release/bdu/files/f71f66a55a413dc58d6f110ac93d5b9003d0582fa21769a921f28d7a392589b9/bdu-0.1.3-linux-x64.tar.gz"
+        sha256 "f71f66a55a413dc58d6f110ac93d5b9003d0582fa21769a921f28d7a392589b9"
       else
-        url "https://anoma.ly/release/bdu/files/3584958248c2a4d61c65a00290368b93af52f00f26263a0ecab7161d3b586ff3/bdu-0.1.2-linux-x64-baseline.tar.gz"
-        sha256 "3584958248c2a4d61c65a00290368b93af52f00f26263a0ecab7161d3b586ff3"
+        url "https://anoma.ly/release/bdu/files/e1b8500c011cbfaca25ff459d195ca801cfaa009d7b6b797e8b0c8443389e38b/bdu-0.1.3-linux-x64-baseline.tar.gz"
+        sha256 "e1b8500c011cbfaca25ff459d195ca801cfaa009d7b6b797e8b0c8443389e38b"
       end
     end
   end
