@@ -1,28 +1,28 @@
 class Bcsv < Formula
   desc "CSV and TSV tool to count, select, filter and rewrite tables, in safe Blood"
   homepage "https://blood-lang.org/bcsv"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bcsv/files/eb01e61771889842d37fe055439415625e3350121c2ac5480b299d5918cc706b/bcsv-0.1.2-macos-arm64.tar.gz"
-      sha256 "eb01e61771889842d37fe055439415625e3350121c2ac5480b299d5918cc706b"
+      url "https://anoma.ly/release/bcsv/files/380b14cd9c5bdb16c53ca6564516753bd97ffd3a98d26edcbc34f46fd14676e8/bcsv-0.1.3-macos-arm64.tar.gz"
+      sha256 "380b14cd9c5bdb16c53ca6564516753bd97ffd3a98d26edcbc34f46fd14676e8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bcsv/files/e2492001ffbc171673a618ec1a80ba1472044fe8fb11792022c673c29cda09aa/bcsv-0.1.2-linux-arm64.tar.gz"
-      sha256 "e2492001ffbc171673a618ec1a80ba1472044fe8fb11792022c673c29cda09aa"
+      url "https://anoma.ly/release/bcsv/files/c2a8d0486c6102f3c6293af69810369d9e0a6783c7f0c6f99878be0037cbc36a/bcsv-0.1.3-linux-arm64.tar.gz"
+      sha256 "c2a8d0486c6102f3c6293af69810369d9e0a6783c7f0c6f99878be0037cbc36a"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bcsv/files/bd1937d4cb363876a37f53ddd440c9b525807aadce7bd27736cb459c81e0a22b/bcsv-0.1.2-linux-x64.tar.gz"
-        sha256 "bd1937d4cb363876a37f53ddd440c9b525807aadce7bd27736cb459c81e0a22b"
+        url "https://anoma.ly/release/bcsv/files/49186f32b2f9a02099d48db4cfa400084dfccde5af4890a33d19b8f0e632ee97/bcsv-0.1.3-linux-x64.tar.gz"
+        sha256 "49186f32b2f9a02099d48db4cfa400084dfccde5af4890a33d19b8f0e632ee97"
       else
-        url "https://anoma.ly/release/bcsv/files/132eae8e94d100da25589763b5206d032232aa5812e6f6eebb977f1bf505bc2f/bcsv-0.1.2-linux-x64-baseline.tar.gz"
-        sha256 "132eae8e94d100da25589763b5206d032232aa5812e6f6eebb977f1bf505bc2f"
+        url "https://anoma.ly/release/bcsv/files/3476923fdf0811d6b7bddbf4cb36fbbd39c32fa3ed39ede7bf37ed7985dbf722/bcsv-0.1.3-linux-x64-baseline.tar.gz"
+        sha256 "3476923fdf0811d6b7bddbf4cb36fbbd39c32fa3ed39ede7bf37ed7985dbf722"
       end
     end
   end
