@@ -5,7 +5,14 @@ class Bpm < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/bpm/files/3a9383444e01ffa1a2a6a014c8121d3191c236f4e696e2044284a90bf814b248/bpm-0.1.3-macos-arm64.tar.gz"
+      sha256 "3a9383444e01ffa1a2a6a014c8121d3191c236f4e696e2044284a90bf814b248"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/bpm/files/3a9383444e01ffa1a2a6a014c8121d3191c236f4e696e2044284a90bf814b248/bpm-0.1.3-macos-arm64.tar.gz"
       sha256 "3a9383444e01ffa1a2a6a014c8121d3191c236f4e696e2044284a90bf814b248"
     end

@@ -5,7 +5,14 @@ class Bdiff < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/bdiff/files/7c450f7bcfaa6114b34a739760f8db919687e616243263a175ca1d3cadf923ee/bdiff-0.2.3-macos-arm64.tar.gz"
+      sha256 "7c450f7bcfaa6114b34a739760f8db919687e616243263a175ca1d3cadf923ee"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/bdiff/files/7c450f7bcfaa6114b34a739760f8db919687e616243263a175ca1d3cadf923ee/bdiff-0.2.3-macos-arm64.tar.gz"
       sha256 "7c450f7bcfaa6114b34a739760f8db919687e616243263a175ca1d3cadf923ee"
     end

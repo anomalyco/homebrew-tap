@@ -5,7 +5,14 @@ class Bfd < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/bfd/files/f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7/bfd-0.1.5-macos-arm64.tar.gz"
+      sha256 "f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/bfd/files/f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7/bfd-0.1.5-macos-arm64.tar.gz"
       sha256 "f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7"
     end

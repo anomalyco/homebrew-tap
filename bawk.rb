@@ -5,7 +5,14 @@ class Bawk < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/bawk/files/d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec/bawk-0.1.3-macos-arm64.tar.gz"
+      sha256 "d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/bawk/files/d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec/bawk-0.1.3-macos-arm64.tar.gz"
       sha256 "d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec"
     end

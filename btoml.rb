@@ -5,7 +5,14 @@ class Btoml < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/btoml/files/bdba98b2de223b731b684d6dc95eee3ff5a49a2703a23502cc9fd245bd7b2b71/btoml-0.2.0-macos-arm64.tar.gz"
+      sha256 "bdba98b2de223b731b684d6dc95eee3ff5a49a2703a23502cc9fd245bd7b2b71"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/btoml/files/bdba98b2de223b731b684d6dc95eee3ff5a49a2703a23502cc9fd245bd7b2b71/btoml-0.2.0-macos-arm64.tar.gz"
       sha256 "bdba98b2de223b731b684d6dc95eee3ff5a49a2703a23502cc9fd245bd7b2b71"
     end

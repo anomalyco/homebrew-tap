@@ -5,7 +5,14 @@ class Bgrep < Formula
   license "MIT"
 
   on_macos do
+    depends_on arch: :arm64
+
     on_arm do
+      url "https://anoma.ly/release/bgrep/files/dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1/bgrep-0.1.9-macos-arm64.tar.gz"
+      sha256 "dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1"
+    end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
       url "https://anoma.ly/release/bgrep/files/dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1/bgrep-0.1.9-macos-arm64.tar.gz"
       sha256 "dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1"
     end
