@@ -1,28 +1,28 @@
 class Bawk < Formula
   desc "Fast POSIX awk written in safe Blood"
   homepage "https://blood-lang.org/bawk"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://anoma.ly/release/bawk/files/afbb1c8eee830362e9102023421f15de0975e145f8cb1c09b03b9af8366673d2/bawk-0.1.2-macos-arm64.tar.gz"
-      sha256 "afbb1c8eee830362e9102023421f15de0975e145f8cb1c09b03b9af8366673d2"
+      url "https://anoma.ly/release/bawk/files/d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec/bawk-0.1.3-macos-arm64.tar.gz"
+      sha256 "d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bawk/files/b7223cd1b1fb594312a0338154a86e95b0a9485d502b78d2a84e16596f5fa994/bawk-0.1.2-linux-arm64.tar.gz"
-      sha256 "b7223cd1b1fb594312a0338154a86e95b0a9485d502b78d2a84e16596f5fa994"
+      url "https://anoma.ly/release/bawk/files/b20df5db23c656d6409e9eab7cb9ab3db809fa422fefafe131801a725b668d73/bawk-0.1.3-linux-arm64.tar.gz"
+      sha256 "b20df5db23c656d6409e9eab7cb9ab3db809fa422fefafe131801a725b668d73"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bawk/files/5aeacfffa7cd9cc106bc655383492ae4cb2e57bc38af9b5b1e08debecf736eab/bawk-0.1.2-linux-x64.tar.gz"
-        sha256 "5aeacfffa7cd9cc106bc655383492ae4cb2e57bc38af9b5b1e08debecf736eab"
+        url "https://anoma.ly/release/bawk/files/49ce3d651b142fc0a16c5d56e4fbb58f33e96eda275df0b1e77d1195aadc63b9/bawk-0.1.3-linux-x64.tar.gz"
+        sha256 "49ce3d651b142fc0a16c5d56e4fbb58f33e96eda275df0b1e77d1195aadc63b9"
       else
-        url "https://anoma.ly/release/bawk/files/c8f568baedc8a732e264abe4e2460114982a794bf815c5e3b71d34a62dd6fb3c/bawk-0.1.2-linux-x64-baseline.tar.gz"
-        sha256 "c8f568baedc8a732e264abe4e2460114982a794bf815c5e3b71d34a62dd6fb3c"
+        url "https://anoma.ly/release/bawk/files/86f0f145f60b89e52e1d0966df0d0439e5c5c9cbc2c9e2ad56c6351d865d8b3e/bawk-0.1.3-linux-x64-baseline.tar.gz"
+        sha256 "86f0f145f60b89e52e1d0966df0d0439e5c5c9cbc2c9e2ad56c6351d865d8b3e"
       end
     end
   end
