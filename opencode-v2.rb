@@ -4,7 +4,7 @@
 class OpencodeV2 < Formula
   desc "OpenCode V2 - the AI coding agent for the terminal"
   homepage "https://github.com/anomalyco/opencode"
-  version "2.6.5"
+  version "2.6.6"
   license "MIT"
 
   depends_on "ripgrep"
@@ -12,21 +12,21 @@ class OpencodeV2 < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://opencode.ai/files/bin/2.6.5/opencode-darwin-arm64.zip"
-      sha256 "a382e36fb99b01ef514c3320f570344c0ab40afbea54489eee70b8387e485081"
+      url "https://opencode.ai/files/bin/2.6.6/opencode-darwin-arm64.zip"
+      sha256 "bb743972e90a818371c432e7076646b7fb2872b94c8b3ebd31717de4c636253d"
     else
-      url "https://opencode.ai/files/bin/2.6.5/opencode-darwin-x64-baseline.zip"
-      sha256 "f92425b1e84f73b91970966d8993bab934d7c88e051db8f2eba90d5d1c0dcc92"
+      url "https://opencode.ai/files/bin/2.6.6/opencode-darwin-x64-baseline.zip"
+      sha256 "49824b8285542ca3fa1650b0292ac67cc907b7b8371fa81c910281db9573043f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://opencode.ai/files/bin/2.6.5/opencode-linux-arm64.tar.gz"
-      sha256 "4e0eff937a94ea45a354ad91b8de361893e339b6dd8ee75551f2f4ced71bcb00"
+      url "https://opencode.ai/files/bin/2.6.6/opencode-linux-arm64.tar.gz"
+      sha256 "503b9673ef2d38ff0ac9253388b9eb51a239d7d11af2fc8388d9872e0a67bba2"
     else
-      url "https://opencode.ai/files/bin/2.6.5/opencode-linux-x64-baseline.tar.gz"
-      sha256 "cf5c94301005eb2691aa526a1fb5f2295ad87cea960b8c10af1efa3e0857c668"
+      url "https://opencode.ai/files/bin/2.6.6/opencode-linux-x64-baseline.tar.gz"
+      sha256 "66c939505a2f03124afbe472501be419ab12c41458563ae09932c8bc6aa5072e"
     end
   end
 
