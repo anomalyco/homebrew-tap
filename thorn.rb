@@ -1,19 +1,19 @@
 class Thorn < Formula
   desc "Package manager and build system with JavaScript recipes"
   homepage "https://github.com/anomalyco/thorn"
-  version "0.3.13"
+  version "0.3.14"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :tahoe
-    url "https://github.com/anomalyco/thorn/releases/download/v0.3.13/thorn-0.3.13-macos-arm64.tar.gz"
-    sha256 "345407cc1564a54c43a74419bf4b3dd4f0a7adf934091f1140dbd578c8d14240"
+    url "https://github.com/anomalyco/thorn/releases/download/v0.3.14/thorn-0.3.14-macos-arm64.tar.gz"
+    sha256 "073914c6a9d69cd4befae74214a9b156791e1205a2dbab915099618ecc8dca9f"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/anomalyco/thorn/releases/download/v0.3.13/thorn-0.3.13-linux-x64.tar.gz"
-    sha256 "a6ef3e26ff31f70712c59eca9236dcf2266205dfa78abf115f573bf0d1605e3f"
+    url "https://github.com/anomalyco/thorn/releases/download/v0.3.14/thorn-0.3.14-linux-x64.tar.gz"
+    sha256 "94f187fe878322de539ce9f6b3345e7c5134b647170033585c8d47e0166295ed"
   end
 
   def install
