@@ -8,13 +8,13 @@ class Bloodshot < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://anoma.ly/release/bloodshot/files/89ce6431570308675325668212d357ed29a12c71d841753976cb1698a1199bb4/bloodshot-0.1.1-macos-arm64.tar.gz"
-      sha256 "89ce6431570308675325668212d357ed29a12c71d841753976cb1698a1199bb4"
+      url "https://anoma.ly/release/bloodshot/files/e75da3d380bf8b440f13800d7ad7148d3d218822aa512d0309d42650c94c9486/bloodshot-0.1.1-macos-arm64.tar.gz"
+      sha256 "e75da3d380bf8b440f13800d7ad7148d3d218822aa512d0309d42650c94c9486"
     end
     # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
     on_intel do
-      url "https://anoma.ly/release/bloodshot/files/89ce6431570308675325668212d357ed29a12c71d841753976cb1698a1199bb4/bloodshot-0.1.1-macos-arm64.tar.gz"
-      sha256 "89ce6431570308675325668212d357ed29a12c71d841753976cb1698a1199bb4"
+      url "https://anoma.ly/release/bloodshot/files/e75da3d380bf8b440f13800d7ad7148d3d218822aa512d0309d42650c94c9486/bloodshot-0.1.1-macos-arm64.tar.gz"
+      sha256 "e75da3d380bf8b440f13800d7ad7148d3d218822aa512d0309d42650c94c9486"
     end
   end
 
@@ -36,13 +36,13 @@ class Bloodshot < Formula
     depends_on "zlib"
 
     on_intel do
-      url "https://anoma.ly/release/bloodshot/files/c7fdf62db2f49ddbc54bb0e33fa558c56d7104f24fbc4f88b9dcc93115a436e9/bloodshot-0.1.1-linux-x64.tar.gz"
-      sha256 "c7fdf62db2f49ddbc54bb0e33fa558c56d7104f24fbc4f88b9dcc93115a436e9"
+      url "https://anoma.ly/release/bloodshot/files/81e318b5fcd81b150e132d4a982801979933cabb27cb2b17d537fe5045decb1f/bloodshot-0.1.1-linux-x64.tar.gz"
+      sha256 "81e318b5fcd81b150e132d4a982801979933cabb27cb2b17d537fe5045decb1f"
     end
     # Linux on arm is refused by depends_on above; this URL only lets brew load the formula there.
     on_arm do
-      url "https://anoma.ly/release/bloodshot/files/c7fdf62db2f49ddbc54bb0e33fa558c56d7104f24fbc4f88b9dcc93115a436e9/bloodshot-0.1.1-linux-x64.tar.gz"
-      sha256 "c7fdf62db2f49ddbc54bb0e33fa558c56d7104f24fbc4f88b9dcc93115a436e9"
+      url "https://anoma.ly/release/bloodshot/files/81e318b5fcd81b150e132d4a982801979933cabb27cb2b17d537fe5045decb1f/bloodshot-0.1.1-linux-x64.tar.gz"
+      sha256 "81e318b5fcd81b150e132d4a982801979933cabb27cb2b17d537fe5045decb1f"
     end
   end
 
