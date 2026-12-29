@@ -1,8 +1,8 @@
 cask "switchblade" do
-  version "0.1.5"
-  sha256 "54892f4e3981a70bc9d539992beec71fc8585ccbe83691ad025987a8d896d5c3"
+  version "0.1.6"
+  sha256 "41b94501ed31952209eee95fcde260392dc9f9adbc129c936cbad5e6c06dd0ce"
 
-  url "https://anoma.ly/release/switchblade/files/54892f4e3981a70bc9d539992beec71fc8585ccbe83691ad025987a8d896d5c3/Switchblade-#{version}-macos-arm64.dmg"
+  url "https://anoma.ly/release/switchblade/files/41b94501ed31952209eee95fcde260392dc9f9adbc129c936cbad5e6c06dd0ce/Switchblade-#{version}-macos-arm64.dmg"
   name "Switchblade"
   desc "Keyboard launcher for apps, files, and clipboard history"
   homepage "https://anoma.ly/switchblade/"
