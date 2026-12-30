@@ -1,10 +1,10 @@
 cask "switchblade" do
-  version "0.1.19"
-  sha256 arm:          "4d8224611410b9d4e9d24d0932fee973d9e52f50106f65f9e260063934cec313",
-         x86_64_linux: "391fdd8d5e51ea77fa2cbdca078774d6c036eb39bc3b3d351d9e8a4210a7f0eb"
+  version "0.1.20"
+  sha256 arm:          "d5825db14bd6394ea0bcce5b8f16c1020717b9c0957eb1d4ca0db729ba5d7aaa",
+         x86_64_linux: "a1667326eef726705183cefa1427a10d1692f89c640ea3e8b8a5bdccca31e61d"
 
   on_macos do
-    url "https://anoma.ly/release/switchblade/files/4d8224611410b9d4e9d24d0932fee973d9e52f50106f65f9e260063934cec313/Switchblade-#{version}-macos-arm64.dmg"
+    url "https://anoma.ly/release/switchblade/files/d5825db14bd6394ea0bcce5b8f16c1020717b9c0957eb1d4ca0db729ba5d7aaa/Switchblade-#{version}-macos-arm64.dmg"
 
     auto_updates true
     depends_on arch: :arm64
@@ -26,7 +26,7 @@ cask "switchblade" do
     ]
   end
   on_linux do
-    url "https://anoma.ly/release/switchblade/files/391fdd8d5e51ea77fa2cbdca078774d6c036eb39bc3b3d351d9e8a4210a7f0eb/switchblade-#{version}-linux-x64.AppImage"
+    url "https://anoma.ly/release/switchblade/files/a1667326eef726705183cefa1427a10d1692f89c640ea3e8b8a5bdccca31e61d/switchblade-#{version}-linux-x64.AppImage"
 
     depends_on arch: :x86_64
 
