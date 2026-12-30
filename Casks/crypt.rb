@@ -1,8 +1,17 @@
 cask "crypt" do
-  version "0.3.3"
-  sha256 "86b9d3e39be240a48ef0c6cb39acc1c0d73c8b5ff537a5a952b4f146d885fe35"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://anoma.ly/release/crypt/files/86b9d3e39be240a48ef0c6cb39acc1c0d73c8b5ff537a5a952b4f146d885fe35/Crypt-macos-arm64.dmg"
+  version "0.3.4"
+  sha256 arm:   "8306e9fff1e19c9fa26f03e0716426a776cf35975bcce5b9ee50fb48eb1f90ef",
+         intel: "3b97b5cef77751d926d45a5b0646efd8f8f5d57a0b7917ed39a230725fa3c18a"
+
+  on_arm do
+    url "https://anoma.ly/release/crypt/files/8306e9fff1e19c9fa26f03e0716426a776cf35975bcce5b9ee50fb48eb1f90ef/Crypt-macos-#{arch}.dmg"
+  end
+  on_intel do
+    url "https://anoma.ly/release/crypt/files/3b97b5cef77751d926d45a5b0646efd8f8f5d57a0b7917ed39a230725fa3c18a/Crypt-macos-#{arch}.dmg"
+  end
+
   name "Crypt"
   desc "Fast, private email app"
   homepage "https://anoma.ly/crypt/"
@@ -15,7 +24,6 @@ cask "crypt" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "Crypt.app"
