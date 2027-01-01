@@ -1,41 +1,43 @@
 class Bgrep < Formula
-  desc "Drop-in ripgrep replacement written in safe Blood"
+  desc "Recursive text search, written in Blood"
   homepage "https://blood-lang.org/bgrep"
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://anoma.ly/release/bgrep/files/dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1/bgrep-0.1.9-macos-arm64.tar.gz"
-      sha256 "dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1"
+      url "https://anoma.ly/release/bgrep/files/0c436e279add15a3bb5e9a547312d3ff6b9034467e99aa0b59855079631b0e14/bgrep-0.1.10-macos-arm64.tar.gz"
+      sha256 "0c436e279add15a3bb5e9a547312d3ff6b9034467e99aa0b59855079631b0e14"
     end
     # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
     on_intel do
-      url "https://anoma.ly/release/bgrep/files/dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1/bgrep-0.1.9-macos-arm64.tar.gz"
-      sha256 "dee688d0274f37107aac96eafc5f37cba7df2dbac00aa06e11bc685c518c37d1"
+      url "https://anoma.ly/release/bgrep/files/0c436e279add15a3bb5e9a547312d3ff6b9034467e99aa0b59855079631b0e14/bgrep-0.1.10-macos-arm64.tar.gz"
+      sha256 "0c436e279add15a3bb5e9a547312d3ff6b9034467e99aa0b59855079631b0e14"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bgrep/files/ed2705dd278fcbf027e82de9860c0a25935fba0586cabb504ddf240d2f95bea4/bgrep-0.1.9-linux-arm64.tar.gz"
-      sha256 "ed2705dd278fcbf027e82de9860c0a25935fba0586cabb504ddf240d2f95bea4"
+      url "https://anoma.ly/release/bgrep/files/9ab7c8fe4a8b04a9afde40ea20c7e4074b006b4010646295103f9df4644aa083/bgrep-0.1.10-linux-arm64.tar.gz"
+      sha256 "9ab7c8fe4a8b04a9afde40ea20c7e4074b006b4010646295103f9df4644aa083"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bgrep/files/329abdc0d96467cb97d56cbfdc4f8c64dff051c97ae284deccbf1e81ac6d37fb/bgrep-0.1.9-linux-x64.tar.gz"
-        sha256 "329abdc0d96467cb97d56cbfdc4f8c64dff051c97ae284deccbf1e81ac6d37fb"
+        url "https://anoma.ly/release/bgrep/files/b477dbabfda824286126ef0ed7a30c7c1de538077ebd3ce8fd22e9ad1c42a38d/bgrep-0.1.10-linux-x64.tar.gz"
+        sha256 "b477dbabfda824286126ef0ed7a30c7c1de538077ebd3ce8fd22e9ad1c42a38d"
       else
-        url "https://anoma.ly/release/bgrep/files/5978cab207bc2549862cc77b6cad35e3d65152338894b054bedbbc08f52f4802/bgrep-0.1.9-linux-x64-baseline.tar.gz"
-        sha256 "5978cab207bc2549862cc77b6cad35e3d65152338894b054bedbbc08f52f4802"
+        url "https://anoma.ly/release/bgrep/files/e5c87917cd11b1752a6c39b9fd8eb9fde6b66d189ff7e292884d440cb9a72e91/bgrep-0.1.10-linux-x64-baseline.tar.gz"
+        sha256 "e5c87917cd11b1752a6c39b9fd8eb9fde6b66d189ff7e292884d440cb9a72e91"
       end
     end
   end
 
   def install
     bin.install "bgrep"
+    prefix.install "THIRD-PARTY-NOTICES.md" if File.exist?("THIRD-PARTY-NOTICES.md")
+    prefix.install "UNICODE-LICENSE.txt" if File.exist?("UNICODE-LICENSE.txt")
   end
 
   test do
