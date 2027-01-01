@@ -1,15 +1,15 @@
 cask "crypt" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.8"
-  sha256 arm:   "aeb4d738c2eeee4a70499107cea29036abe9d55e27638d0b8bd596006a69402b",
-         intel: "bea53a9afd041647edc5e15abf9442a954e4a08749962b1d4f8fbecac2abb407"
+  version "0.3.9"
+  sha256 arm:   "da87a19e90d48307ae8f8cf311540de1569160f6ab2743395342bf3b36ee6199",
+         intel: "0b8aeb5db0d80c8b0b13156d3831e2d54a6b5309e89cc72d45bdffd64c62e63b"
 
   on_arm do
-    url "https://anoma.ly/release/crypt/files/aeb4d738c2eeee4a70499107cea29036abe9d55e27638d0b8bd596006a69402b/Crypt-macos-#{arch}.dmg"
+    url "https://anoma.ly/release/crypt/files/da87a19e90d48307ae8f8cf311540de1569160f6ab2743395342bf3b36ee6199/Crypt-macos-#{arch}.dmg"
   end
   on_intel do
-    url "https://anoma.ly/release/crypt/files/bea53a9afd041647edc5e15abf9442a954e4a08749962b1d4f8fbecac2abb407/Crypt-macos-#{arch}.dmg"
+    url "https://anoma.ly/release/crypt/files/0b8aeb5db0d80c8b0b13156d3831e2d54a6b5309e89cc72d45bdffd64c62e63b/Crypt-macos-#{arch}.dmg"
   end
 
   name "Crypt"
