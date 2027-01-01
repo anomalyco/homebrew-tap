@@ -1,41 +1,43 @@
 class Bfd < Formula
-  desc "Drop-in parallel fd file finder written in safe Blood"
+  desc "Parallel file search, written in Blood"
   homepage "https://blood-lang.org/bfd"
-  version "0.1.5"
+  version "0.1.6"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://anoma.ly/release/bfd/files/f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7/bfd-0.1.5-macos-arm64.tar.gz"
-      sha256 "f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7"
+      url "https://anoma.ly/release/bfd/files/e9b04d6431906c1e513b7b2ed2d1c650b913690c9fdc9e9d48440f5d0daf5114/bfd-0.1.6-macos-arm64.tar.gz"
+      sha256 "e9b04d6431906c1e513b7b2ed2d1c650b913690c9fdc9e9d48440f5d0daf5114"
     end
     # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
     on_intel do
-      url "https://anoma.ly/release/bfd/files/f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7/bfd-0.1.5-macos-arm64.tar.gz"
-      sha256 "f9a70153ac93bd2ad71ae68bff830117fbd78c62e0a64cb697902459f2bd5ac7"
+      url "https://anoma.ly/release/bfd/files/e9b04d6431906c1e513b7b2ed2d1c650b913690c9fdc9e9d48440f5d0daf5114/bfd-0.1.6-macos-arm64.tar.gz"
+      sha256 "e9b04d6431906c1e513b7b2ed2d1c650b913690c9fdc9e9d48440f5d0daf5114"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bfd/files/99146f3c0df48f9dab98eb3eb916d80a097b4d121a2afd2196fccd64c022040d/bfd-0.1.5-linux-arm64.tar.gz"
-      sha256 "99146f3c0df48f9dab98eb3eb916d80a097b4d121a2afd2196fccd64c022040d"
+      url "https://anoma.ly/release/bfd/files/5f386076457d0c47c3b88a1bcf5d56b49ecbf9155dda813f3af0ec4faccc0779/bfd-0.1.6-linux-arm64.tar.gz"
+      sha256 "5f386076457d0c47c3b88a1bcf5d56b49ecbf9155dda813f3af0ec4faccc0779"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bfd/files/24678737810d733349fb859d10bc9365d0c903a0b89f4a674df3fc1b7a86306d/bfd-0.1.5-linux-x64.tar.gz"
-        sha256 "24678737810d733349fb859d10bc9365d0c903a0b89f4a674df3fc1b7a86306d"
+        url "https://anoma.ly/release/bfd/files/1401e57e6faffb45069f20724a7daac9d8eb24bc8f835cb4cb987085c53bce57/bfd-0.1.6-linux-x64.tar.gz"
+        sha256 "1401e57e6faffb45069f20724a7daac9d8eb24bc8f835cb4cb987085c53bce57"
       else
-        url "https://anoma.ly/release/bfd/files/f53ac8f69e20baee2298f77331cf1f13ba5caaffb278b3732c4d122155bfc7bb/bfd-0.1.5-linux-x64-baseline.tar.gz"
-        sha256 "f53ac8f69e20baee2298f77331cf1f13ba5caaffb278b3732c4d122155bfc7bb"
+        url "https://anoma.ly/release/bfd/files/ff5e26a1985ce8c75f1486fa392978e481e316fb10a01494c9d77501f39c65e0/bfd-0.1.6-linux-x64-baseline.tar.gz"
+        sha256 "ff5e26a1985ce8c75f1486fa392978e481e316fb10a01494c9d77501f39c65e0"
       end
     end
   end
 
   def install
     bin.install "bfd"
+    prefix.install "THIRD-PARTY-NOTICES.md" if File.exist?("THIRD-PARTY-NOTICES.md")
+    prefix.install "UNICODE-LICENSE.txt" if File.exist?("UNICODE-LICENSE.txt")
   end
 
   test do
