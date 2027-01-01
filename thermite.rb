@@ -10,6 +10,11 @@ class Thermite < Formula
       url "https://anoma.ly/release/thermite/files/c30f9865b18853abc17760d65db8231967a1ef6aa26be223693e547a1c8e13c7/thermite-macos-arm64.tar.gz"
       sha256 "c30f9865b18853abc17760d65db8231967a1ef6aa26be223693e547a1c8e13c7"
     end
+    # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
+    on_intel do
+      url "https://anoma.ly/release/thermite/files/c30f9865b18853abc17760d65db8231967a1ef6aa26be223693e547a1c8e13c7/thermite-macos-arm64.tar.gz"
+      sha256 "c30f9865b18853abc17760d65db8231967a1ef6aa26be223693e547a1c8e13c7"
+    end
   end
 
   on_linux do
