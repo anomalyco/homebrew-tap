@@ -1,6 +1,8 @@
 cask "switchblade" do
   version "0.1.35"
   sha256 arm:          "42860dcdc4b04fb9d3ad2965fa6008478691aed3b66b4eee5d6f683eea8d05b3",
+         intel:        "42860dcdc4b04fb9d3ad2965fa6008478691aed3b66b4eee5d6f683eea8d05b3",
+         arm64_linux:  "e4feb4ee4d0dc57e5d93a4df84c93894d31a4a14e19eeccc6f7afda67d682170",
          x86_64_linux: "e4feb4ee4d0dc57e5d93a4df84c93894d31a4a14e19eeccc6f7afda67d682170"
 
   on_macos do
