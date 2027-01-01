@@ -1,41 +1,43 @@
 class Bawk < Formula
-  desc "Fast POSIX awk written in safe Blood"
+  desc "Awk interpreter, written in Blood"
   homepage "https://blood-lang.org/bawk"
-  version "0.1.3"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://anoma.ly/release/bawk/files/d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec/bawk-0.1.3-macos-arm64.tar.gz"
-      sha256 "d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec"
+      url "https://anoma.ly/release/bawk/files/d02a412d2e4ab5dade6fa2a35244f452ccb4bd457821b48f4cbf9dfa8af1bafb/bawk-0.2.0-macos-arm64.tar.gz"
+      sha256 "d02a412d2e4ab5dade6fa2a35244f452ccb4bd457821b48f4cbf9dfa8af1bafb"
     end
     # Intel Macs are refused by depends_on above; this URL only lets brew load the formula there.
     on_intel do
-      url "https://anoma.ly/release/bawk/files/d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec/bawk-0.1.3-macos-arm64.tar.gz"
-      sha256 "d47811d41c48125616fde528cb0f9cc1172ab47b4be0c96d68512afa0ab580ec"
+      url "https://anoma.ly/release/bawk/files/d02a412d2e4ab5dade6fa2a35244f452ccb4bd457821b48f4cbf9dfa8af1bafb/bawk-0.2.0-macos-arm64.tar.gz"
+      sha256 "d02a412d2e4ab5dade6fa2a35244f452ccb4bd457821b48f4cbf9dfa8af1bafb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://anoma.ly/release/bawk/files/b20df5db23c656d6409e9eab7cb9ab3db809fa422fefafe131801a725b668d73/bawk-0.1.3-linux-arm64.tar.gz"
-      sha256 "b20df5db23c656d6409e9eab7cb9ab3db809fa422fefafe131801a725b668d73"
+      url "https://anoma.ly/release/bawk/files/17b84c396d558678a93fb6530f3c2c36af961973917dd29a9267b147007fb714/bawk-0.2.0-linux-arm64.tar.gz"
+      sha256 "17b84c396d558678a93fb6530f3c2c36af961973917dd29a9267b147007fb714"
     end
     on_intel do
       if Hardware::CPU.avx2?
-        url "https://anoma.ly/release/bawk/files/49ce3d651b142fc0a16c5d56e4fbb58f33e96eda275df0b1e77d1195aadc63b9/bawk-0.1.3-linux-x64.tar.gz"
-        sha256 "49ce3d651b142fc0a16c5d56e4fbb58f33e96eda275df0b1e77d1195aadc63b9"
+        url "https://anoma.ly/release/bawk/files/55768ff9d5d4cc376e48464ea220cecbe9779fd498882d4cc6124b1099cdb8fd/bawk-0.2.0-linux-x64.tar.gz"
+        sha256 "55768ff9d5d4cc376e48464ea220cecbe9779fd498882d4cc6124b1099cdb8fd"
       else
-        url "https://anoma.ly/release/bawk/files/86f0f145f60b89e52e1d0966df0d0439e5c5c9cbc2c9e2ad56c6351d865d8b3e/bawk-0.1.3-linux-x64-baseline.tar.gz"
-        sha256 "86f0f145f60b89e52e1d0966df0d0439e5c5c9cbc2c9e2ad56c6351d865d8b3e"
+        url "https://anoma.ly/release/bawk/files/33fa1511df439dbde200cfcdb2ebb811fd362862dd00234c6f094c888d90c859/bawk-0.2.0-linux-x64-baseline.tar.gz"
+        sha256 "33fa1511df439dbde200cfcdb2ebb811fd362862dd00234c6f094c888d90c859"
       end
     end
   end
 
   def install
     bin.install "bawk"
+    prefix.install "THIRD-PARTY-NOTICES.md" if File.exist?("THIRD-PARTY-NOTICES.md")
+    prefix.install "UNICODE-LICENSE.txt" if File.exist?("UNICODE-LICENSE.txt")
   end
 
   test do
