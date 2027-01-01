@@ -1,10 +1,10 @@
 cask "switchblade" do
-  version "0.1.30"
-  sha256 arm:          "20ac3464b87df1ca7f4366caf0789f8f3239791c7edc7dfada453f17f84bacb4",
-         x86_64_linux: "81d54011646b8a1e784a19248f1a9e23038b9dceb7b777ccd173f6e1dd963cae"
+  version "0.1.31"
+  sha256 arm:          "c9ae7141f153fbdf788ad62b9474245db70a21f944d03e75cb29aebbd1228f31",
+         x86_64_linux: "152e0dabeb7f7a9849b81cbad47c6afca17b3505a874cb470aabf9e709492554"
 
   on_macos do
-    url "https://anoma.ly/release/switchblade/files/20ac3464b87df1ca7f4366caf0789f8f3239791c7edc7dfada453f17f84bacb4/Switchblade-#{version}-macos-arm64.dmg"
+    url "https://anoma.ly/release/switchblade/files/c9ae7141f153fbdf788ad62b9474245db70a21f944d03e75cb29aebbd1228f31/Switchblade-#{version}-macos-arm64.dmg"
 
     auto_updates true
     depends_on arch: :arm64
@@ -16,6 +16,7 @@ cask "switchblade" do
     uninstall quit: "anomaly.switchblade"
 
     zap trash: [
+      "~/.cache/switchblade",
       "~/.config/switchblade",
       "~/.local/share/switchblade",
       "~/Library/Caches/anomaly.switchblade",
@@ -26,7 +27,7 @@ cask "switchblade" do
     ]
   end
   on_linux do
-    url "https://anoma.ly/release/switchblade/files/81d54011646b8a1e784a19248f1a9e23038b9dceb7b777ccd173f6e1dd963cae/switchblade-#{version}-linux-x64.AppImage"
+    url "https://anoma.ly/release/switchblade/files/152e0dabeb7f7a9849b81cbad47c6afca17b3505a874cb470aabf9e709492554/switchblade-#{version}-linux-x64.AppImage"
 
     depends_on arch: :x86_64
 
